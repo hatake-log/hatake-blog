@@ -1,5 +1,5 @@
 ---
-title: "公開鍵はいつ露出するのか。Codablecashのコードで確かめてみた"
+title: "公開鍵はいつ露出するのか。Codablecashのコードを見てみた"
 slug: "pubkey-exposure"
 date: 2026-12-06T12:00:00+09:00
 draft: false
