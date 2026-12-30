@@ -1,5 +1,5 @@
 ---
-title: "テストコードで学ぶ送金の基本 | ビットコイン"
+title: "テストコードで学ぶ送金の基本 | Bitcoin"
 slug: "bitcoin-test-wallet-basic"
 date: 2026-12-30T15:00:00+09:00
 draft: false
